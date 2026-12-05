@@ -1,0 +1,17 @@
+DETALLE WILMA - ARCHIVOS EN LA RAIZ
+
+Sube TODOS estos archivos directamente a la raiz del repositorio GitHub.
+No necesitas crear ni seleccionar carpetas.
+
+Archivos:
+- index.html
+- carta.html
+- jardin.html
+- final.html
+- estilos.css
+- app.js
+- a-donde-va-el-viento.mp3
+- yellow-coldplay.mp3
+
+IMPORTANTE: En GitHub Pages configura Settings > Pages > Deploy from a branch > main > /(root).
+La reproduccion automatica con sonido puede ser bloqueada por el navegador; el codigo reintenta al primer toque.

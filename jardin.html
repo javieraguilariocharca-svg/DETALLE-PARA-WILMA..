@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un jardín para Wilma</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body data-page="jardin">
+    <div class="fondo-estrellas" id="estrellas"></div>
+    <div class="lluvia-petalos" id="petalos"></div>
+
+    <header class="barra">
+        <a href="index.html" class="logo">✦ W.</a>
+        <span>UN JARDÍN DE DESEOS</span>
+        <button class="music-button" id="musicButton">♪ Música</button>
+    </header>
+
+    <main class="pagina-interior">
+        <section class="contenido-interior">
+            <span class="eyebrow">02 — PARA TU CAMINO</span>
+            <h1>Un jardín de<br><span>buenos deseos</span></h1>
+            <p class="descripcion">Cada flor representa algo bonito que deseo para esta nueva etapa de tu vida.</p>
+
+            <div class="jardin-grid">
+                <article class="flor-card revelar"><div class="flor-icono">🌷</div><h2>Felicidad</h2><p>Que siempre tengas razones para sonreír y disfrutar cada momento.</p></article>
+                <article class="flor-card revelar"><div class="flor-icono">🌸</div><h2>Éxito</h2><p>Que tus esfuerzos te acerquen a cada uno de tus sueños.</p></article>
+                <article class="flor-card revelar"><div class="flor-icono">🌻</div><h2>Esperanza</h2><p>Que nunca pierdas la ilusión de comenzar algo nuevo.</p></article>
+                <article class="flor-card revelar"><div class="flor-icono">🌹</div><h2>Tranquilidad</h2><p>Que encuentres paz, cariño y personas que valoren tu corazón.</p></article>
+            </div>
+
+            <div class="frase-jardin revelar">«Que la vida te sorprenda con cosas tan bonitas como las que todavía sueñas».</div>
+            <a href="final.html" class="boton boton-dorado">Descubrir el último mensaje →</a>
+        </section>
+    </main>
+    <audio id="musicaAmbiente" autoplay loop preload="auto">
+        <source src="a-donde-va-el-viento.mp3" type="audio/mpeg">
+    </audio>
+    <script src="app.js"></script>
+</body>
+</html>
